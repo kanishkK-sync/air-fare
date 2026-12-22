@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: vayuindex-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SERPAPI_API_KEY
+        sync: false
+      - key: CRON_SECRET
+        sync: false
+      - key: SCRAPER_MODE
+        value: replay

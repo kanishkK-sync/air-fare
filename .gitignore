@@ -1,0 +1,24 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+tests/test-results/
+tests/playwright-report/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+{
+  "_about": "VayuIndex Light GlassyUI Design Tokens (SIH26056 — MOSPI)",
+  "color": {
+    "bg": "#faf9f7",
+    "surface": "#ffffff",
+    "surface-subtle": "#f3f4f6",
+    "border": "#e2e5ea",
+    "border-input": "#757d8a",
+    "text": "#181a1f",
+    "text-muted": "#555c68",
+    "accent": "#0067d9",
+    "accent-text": "#0052b3",
+    "on-accent": "#ffffff",
+    "success": "#0d7a4f",
+    "success-bg": "#ecfdf5",
+    "warning": "#9a5200",
+    "warning-bg": "#fffbeb",
+    "danger": "#b8143a",
+    "danger-bg": "#fff1f2"
+  },
+  "pairs": [
+    ["text", "bg"],
+    ["text", "surface"],
+    ["text", "surface-subtle"],
+    ["text-muted", "bg"],
+    ["text-muted", "surface"],
+    ["text-muted", "surface-subtle"],
+    ["on-accent", "accent"],
+    ["accent-text", "bg"],
+    ["accent-text", "surface"],
+    ["success", "surface"],
+    ["success", "success-bg"],
+    ["warning", "surface"],
+    ["warning", "warning-bg"],
+    ["danger", "surface"],
+    ["danger", "danger-bg"],
+    ["border-input", "bg", "ui"],
+    ["border-input", "surface", "ui"]
+  ]
+}

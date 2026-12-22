@@ -1,0 +1,1 @@
+"""VayuIndex FastAPI backend package."""

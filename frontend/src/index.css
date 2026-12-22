@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --vy-bg: #faf9f7;
+  --vy-surface: #ffffff;
+  --vy-surface-subtle: #f3f4f6;
+  --vy-border: #e2e5ea;
+  --vy-border-input: #757d8a;
+  --vy-text: #181a1f;
+  --vy-text-muted: #555c68;
+  --vy-accent: #0067d9;
+  --vy-accent-text: #0052b3;
+  --vy-on-accent: #ffffff;
+  --vy-success: #0d7a4f;
+  --vy-success-bg: #ecfdf5;
+  --vy-warning: #9a5200;
+  --vy-warning-bg: #fffbeb;
+  --vy-danger: #b8143a;
+  --vy-danger-bg: #fff1f2;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: var(--vy-bg);
+    color: var(--vy-text);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.vayu-ambient-bg {
+  background-color: var(--vy-bg);
+  background-image:
+    radial-gradient(60rem 36rem at 8% -4%, rgba(0, 103, 217, 0.08), transparent 60%),
+    radial-gradient(50rem 32rem at 92% 6%, rgba(240, 74, 40, 0.06), transparent 60%),
+    radial-gradient(45rem 30rem at 50% 95%, rgba(13, 122, 79, 0.05), transparent 65%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(24, 26, 31, 0.09);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 4px 20px rgba(15, 23, 42, 0.045),
+    0 1px 3px rgba(15, 23, 42, 0.06);
+  border-radius: 1rem;
+}
+
+.glass-header {
+  background: rgba(250, 249, 247, 0.86);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  border-bottom: 1px solid rgba(24, 26, 31, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible,
+input[type="range"]:focus-visible {
+  outline: 2px solid var(--vy-text-muted);
+  outline-offset: 2px;
+}
+
+/* Leaflet light GlassyUI overrides (WCAG AA compliant) */
+.leaflet-container {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #eef3f9;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #555c68 !important;
+  font-size: 11px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #0052b3 !important;
+}
+
+.leaflet-bar a {
+  color: #181a1f !important;
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-color: #e2e5ea !important;
+}
+
+.vayu-map-tooltip.leaflet-tooltip {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(24, 26, 31, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
+  color: #181a1f;
+  padding: 8px 11px;
+}

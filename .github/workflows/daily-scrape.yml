@@ -1,0 +1,34 @@
+name: VayuIndex Daily Scrape Cron
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 IST daily
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-daily-scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render VayuIndex Scrape
+        env:
+          BACKEND_URL: ${{ secrets.BACKEND_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$BACKEND_URL" ]; then
+            echo "ERROR: BACKEND_URL repository secret is not configured."
+            exit 1
+          fi
+          TARGET_URL="${BACKEND_URL%/}/api/scrape/trigger"
+          HTTP_STATUS=$(curl -sS -o response.json -w "%{http_code}" \
+            -X POST "$TARGET_URL" \
+            -H "Content-Type: application/json" \
+            -H "X-Cron-Secret: ${CRON_SECRET}" \
+            -d '{"mode":"live"}')
+          echo "HTTP Status: $HTTP_STATUS"
+          cat response.json
+          echo ""
+          if [ "$HTTP_STATUS" -lt 200 ] || [ "$HTTP_STATUS" -ge 300 ]; then
+            echo "ERROR: Scrape trigger failed with HTTP $HTTP_STATUS"
+            exit 1
+          fi

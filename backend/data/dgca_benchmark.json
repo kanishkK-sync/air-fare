@@ -1,0 +1,277 @@
+{
+  "source": "DGCA-Public-Benchmark",
+  "methodology": "DGCA Monthly/Rolling Domestic Average Fare Tariff Index (Base=100.0)",
+  "base_reference": "MoSPI-CPI-Base-2024=100.0",
+  "records": [
+    {
+      "date": "2026-11-06",
+      "dgca_benchmark": 101.8,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-07",
+      "dgca_benchmark": 102.61,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-08",
+      "dgca_benchmark": 103.35,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-09",
+      "dgca_benchmark": 101.95,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-10",
+      "dgca_benchmark": 102.36,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-11",
+      "dgca_benchmark": 102.55,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-12",
+      "dgca_benchmark": 102.53,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-13",
+      "dgca_benchmark": 104.32,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-14",
+      "dgca_benchmark": 103.97,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-15",
+      "dgca_benchmark": 103.54,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-16",
+      "dgca_benchmark": 101.12,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-17",
+      "dgca_benchmark": 100.78,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-18",
+      "dgca_benchmark": 100.58,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-19",
+      "dgca_benchmark": 100.56,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-20",
+      "dgca_benchmark": 102.77,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-21",
+      "dgca_benchmark": 103.19,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-22",
+      "dgca_benchmark": 103.79,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-23",
+      "dgca_benchmark": 102.53,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-24",
+      "dgca_benchmark": 103.35,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-25",
+      "dgca_benchmark": 104.16,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-26",
+      "dgca_benchmark": 104.89,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-27",
+      "dgca_benchmark": 107.48,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-28",
+      "dgca_benchmark": 107.88,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-29",
+      "dgca_benchmark": 108.06,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-11-30",
+      "dgca_benchmark": 106.03,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-01",
+      "dgca_benchmark": 105.81,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-02",
+      "dgca_benchmark": 105.46,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-03",
+      "dgca_benchmark": 105.03,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-04",
+      "dgca_benchmark": 106.61,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-05",
+      "dgca_benchmark": 106.27,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-06",
+      "dgca_benchmark": 106.08,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-07",
+      "dgca_benchmark": 104.08,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-08",
+      "dgca_benchmark": 104.29,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-09",
+      "dgca_benchmark": 104.72,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-10",
+      "dgca_benchmark": 105.33,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-11",
+      "dgca_benchmark": 108.08,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-12",
+      "dgca_benchmark": 108.9,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-13",
+      "dgca_benchmark": 109.71,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-14",
+      "dgca_benchmark": 108.43,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-15",
+      "dgca_benchmark": 109.01,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-16",
+      "dgca_benchmark": 109.4,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-17",
+      "dgca_benchmark": 109.57,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-18",
+      "dgca_benchmark": 111.53,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-19",
+      "dgca_benchmark": 112.71,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    },
+    {
+      "date": "2026-12-20",
+      "dgca_benchmark": 112.35,
+      "source": "DGCA-Public-Benchmark",
+      "base_reference": "MoSPI-CPI-Base-2024=100.0"
+    }
+  ]
+}
